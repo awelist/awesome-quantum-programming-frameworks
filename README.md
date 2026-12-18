@@ -37,6 +37,7 @@
 - **[Quipper](https://www.mathstat.dal.ca/~selinger/quipper/)** - A functional programming language for quantum computing, designed for scalability.
 - **[Strawberry Fields](https://strawberryfields.ai/)** - A library by Xanadu for photonic quantum computing.
 - **[D-Wave Ocean SDK](https://ocean.dwavesys.com/)** - A set of tools for programming D-Wave's quantum annealers.
+- **[QForge](https://github.com/nazeeh111/QForge)** - Compile fixed-point nonlinear functions to reversible OpenQASM 3 quantum circuits with checkable error bounds and resource reports.
 
 ## Simulation Tools
 
