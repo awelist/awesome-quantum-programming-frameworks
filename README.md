@@ -30,6 +30,7 @@
 - **[Cirq](https://quantumai.google/cirq)** - A Python framework by Google for designing, simulating, and running quantum algorithms on hardware.
 - **[Forest SDK](https://www.rigetti.com/forest)** - A development environment by Rigetti Computing for quantum programming.
 - **[PennyLane](https://pennylane.ai/)** - A Python library for quantum machine learning, compatible with multiple quantum frameworks.
+- [QForge](https://github.com/nazeeh111/QForge) - Specialized compiler for signed fixed-point nonlinear functions that generates reversible quantum add-oracles and OpenQASM 3 circuits, with checkable error certificates, formal verification, and resource reports.
 - **[Quipper](https://www.mathstat.dal.ca/~selinger/quipper/)** - A functional programming language for quantum computing, designed for scalability.
 - **[Strawberry Fields](https://strawberryfields.ai/)** - A library by Xanadu for photonic quantum computing.
 - **[D-Wave Ocean SDK](https://ocean.dwavesys.com/)** - A set of tools for programming D-Wave's quantum annealers.
